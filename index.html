@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Fundamentals Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main id="quiz-wrapper">
+        <section id="start-screen" class="container">
+            <h1 class="title">JavaScript Fundamentals Quiz</h1>
+            <p class="description">Test your knowledge of JS basics!</p>
+            <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+        </section>
+
+        <section id="quiz-container" class="container hidden">
+            <header class="quiz-header">
+                <span id="progress">Question 1 of 4</span>
+            </header>
+            
+            <div id="question-content">
+                <h2 id="question-text">Question text goes here</h2>
+                <div id="options-container" class="options-grid">
+                    </div>
+            </div>
+
+            <footer class="quiz-footer">
+                <button id="next-btn" class="btn hidden">Next Question</button>
+            </footer>
+        </section>
+
+        <section id="result-container" class="container hidden">
+            <h2>Quiz Complete!</h2>
+            <div class="score-display">
+            <h2>Your Score: <span id="final-score">0</span> / <span id="total-questions">0</span></h2>
+            </div>
+            <button id="restart-btn" class="btn">Try Again</button>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
